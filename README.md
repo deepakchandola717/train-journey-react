@@ -2,7 +2,6 @@
 
 Build a train journey planner from the supplied timetable. A passenger should be able to find a train, select seats that remain free for their entire journey and review the selection.
 
-**Suggested time** 5–6 hours for the core exercise.  
 **Data** Synthetic timetable for 7–8 December 2026, with 3 routes, 10 train runs, 21 coaches and 369 seats.  
 **Scope** A React frontend using the local JSON. The booking review is a simulation.
 
