@@ -55,7 +55,7 @@ npm run dev
 | `seat.position` / `seat.operationalStatus` | Window, middle or aisle position / `inService` or `outOfService`. |
 | `seat.reservations[]` | Reservation ranges defined by stop IDs from the enclosing run’s calling pattern. The array can be empty or contain several records. |
 
-## Stretch task · Find seats together
+## Bonus task · Find seats together
 
 Add a **Find seats together** action that highlights one available group for the party size. A group must occupy consecutive positions in the same row and block of a single coach. It cannot cross an aisle. Search coaches, rows, blocks and seats in dataset order so that the suggestion is deterministic. If a group is found, let the user apply it to replace their selection. If none are found, explain why and preserve manual selection.
 
