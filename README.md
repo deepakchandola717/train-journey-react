@@ -1,4 +1,4 @@
-# RailSeat · React trainee assessment
+# RailSeat · React assessment
 
 Build a train journey planner from the supplied timetable. A passenger should be able to find a train, select seats that remain free for their entire journey and review the selection.
 
